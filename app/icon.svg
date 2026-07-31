@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 72" width="64" height="72">
+  <defs>
+    <linearGradient id="s" x1="8" y1="4" x2="56" y2="68" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#241640"/>
+      <stop offset=".55" stop-color="#180f2d"/>
+      <stop offset="1" stop-color="#0a0715"/>
+    </linearGradient>
+    <linearGradient id="e" x1="10" y1="2" x2="54" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#c4abff"/>
+      <stop offset=".45" stop-color="#9059ff"/>
+      <stop offset="1" stop-color="#ff5f0f"/>
+    </linearGradient>
+    <linearGradient id="t" x1="24" y1="8" x2="42" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffc04a"/>
+      <stop offset="1" stop-color="#ff5f0f"/>
+    </linearGradient>
+    <clipPath id="c"><path d="M32 2.5 L59.5 13 V38.5 L32 69.5 L4.5 38.5 V13 Z"/></clipPath>
+  </defs>
+  <path d="M32 2.5 L59.5 13 V38.5 L32 69.5 L4.5 38.5 V13 Z" fill="url(#s)"/>
+  <g clip-path="url(#c)">
+    <path d="M2 60 L20 36.5 L27.5 47 L38 30 L54 52.5 L62 60 V72 H2 Z" fill="#6d34d4" fill-opacity=".92"/>
+    <path d="M38 30 L44.5 39 L41 40.5 L38 36.5 L34.5 42 L31.5 37.5 Z" fill="#ece5ff" fill-opacity=".85"/>
+  </g>
+  <path d="M32 7 L34.7 17.3 L45 20 L34.7 22.7 L32 33 L29.3 22.7 L19 20 L29.3 17.3 Z" fill="url(#t)"/>
+  <path d="M32 2.5 L59.5 13 V38.5 L32 69.5 L4.5 38.5 V13 Z" fill="none" stroke="url(#e)" stroke-width="2.6" stroke-linejoin="round"/>
+</svg>
